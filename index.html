@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Baklawa Bites</title>
+  <meta name="description" content="Baklawa Bites — Palestinian–Jordanian style baklawa in perfect bite-sized boxes." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="#top" aria-label="Baklawa Bites Home">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <h1>Baklawa Bites</h1>
+            <span>Palestinian–Jordanian style • Pistachio-forward</span>
+          </div>
+        </a>
+
+        <nav class="navlinks" aria-label="Primary">
+          <a class="pill" href="#packages">Packages</a>
+          <a class="pill" href="#story">Our Story</a>
+          <a class="pill" href="#faq">FAQ</a>
+          <button class="cartbtn" id="openCart" type="button" aria-haspopup="dialog" aria-controls="cartDrawer">
+            Cart <span class="badge" id="cartCount">0</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="heroGrid">
+          <div class="heroCard">
+            <div class="pad">
+              <div class="kicker"><span class="dot"></span> Small-batch • Gift-ready • Bite-sized</div>
+              <h2 class="heroTitle">Baklawa made for <em>sharing</em> — in perfect bites.</h2>
+              <p class="heroSub">
+                Inspired by Palestinian–Jordanian family tables: crisp, flaky layers, a balanced syrup finish,
+                and a pistachio sprinkle that brings it all together.
+              </p>
+
+              <div class="ctas">
+                <a class="btn btnPrimary" href="#packages">Shop Packages</a>
+                <a class="btn btnGhost" href="#story">Read Our Story</a>
+              </div>
+
+              <div class="heroMeta">
+                <div class="metaItem">✨ Premium presentation</div>
+                <div class="metaItem">💚 Pistachio-forward</div>
+                <div class="metaItem">🎁 Built for gifting</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="heroMedia">
+            <div class="mediaTile">
+              <img src="assets/img/pan_diamonds.png" alt="Baklawa tray cut into diamond pieces with pistachios" />
+              <div class="mediaLabel">Classic diamond cut</div>
+            </div>
+            <div class="mediaTile">
+              <img src="assets/img/closeup_grid.png" alt="Baklawa bites close-up with pistachio topping" />
+              <div class="mediaLabel">Signature pistachio finish</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="sectionHeader">
+          <div>
+            <h2>Packages</h2>
+            <p>Choose a box size and add it to your cart.</p>
+          </div>
+          <p class="small">Shipping: $4.99 per order</p>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <div class="cardTop">
+              <img src="assets/img/bites_tray.png" alt="Baklawa bites arranged on a tray" />
+              <div class="ribbon">Starter</div>
+            </div>
+            <div class="cardBody">
+              <div class="priceRow">
+                <div>
+                  <div style="font-weight:800">12 Bites</div>
+                  <div class="small">Sampler Box</div>
+                </div>
+                <div class="price">$13.99</div>
+              </div>
+              <ul class="bullets">
+                <li>Perfect for first-time buyers</li>
+                <li>Gift-ready presentation</li>
+                <li>Pistachio sprinkle on top</li>
+              </ul>
+              <div class="cardActions">
+                <div class="qty" data-id="bb12">
+                  <button type="button" aria-label="Decrease">−</button>
+                  <span>0</span>
+                  <button type="button" aria-label="Increase">+</button>
+                </div>
+                <button class="add" type="button" data-add="bb12">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="cardTop">
+              <img src="assets/img/pan_diamonds.png" alt="Baklawa cut in diamonds with pistachios" />
+              <div class="ribbon">Popular</div>
+            </div>
+            <div class="cardBody">
+              <div class="priceRow">
+                <div>
+                  <div style="font-weight:800">24 Bites</div>
+                  <div class="small">Share Box</div>
+                </div>
+                <div class="price">$24.99</div>
+              </div>
+              <ul class="bullets">
+                <li>Best value for sharing</li>
+                <li>Great for small gatherings</li>
+                <li>Flaky layers, honey-kissed</li>
+              </ul>
+              <div class="cardActions">
+                <div class="qty" data-id="bb24">
+                  <button type="button" aria-label="Decrease">−</button>
+                  <span>0</span>
+                  <button type="button" aria-label="Increase">+</button>
+                </div>
+                <button class="add" type="button" data-add="bb24">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="cardTop">
+              <img src="assets/img/closeup_grid.png" alt="Baklawa bites close-up with pistachio topping" />
+              <div class="ribbon">Celebration</div>
+            </div>
+            <div class="cardBody">
+              <div class="priceRow">
+                <div>
+                  <div style="font-weight:800">48 Bites</div>
+                  <div class="small">Party / Gifting Box</div>
+                </div>
+                <div class="price">$44.99</div>
+              </div>
+              <ul class="bullets">
+                <li>Perfect for events & offices</li>
+                <li>Premium presentation</li>
+                <li>More bites, more joy</li>
+              </ul>
+              <div class="cardActions">
+                <div class="qty" data-id="bb48">
+                  <button type="button" aria-label="Decrease">−</button>
+                  <span>0</span>
+                  <button type="button" aria-label="Increase">+</button>
+                </div>
+                <button class="add" type="button" data-add="bb48">Add to cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="story">
+      <div class="container">
+        <div class="sectionHeader">
+          <div>
+            <h2>Our Story</h2>
+            <p>A Palestinian–Jordanian love letter in layers.</p>
+          </div>
+        </div>
+
+        <div class="story">
+          <div class="storyCard">
+            <h3>From our family table to yours</h3>
+            <p>
+              Baklawa Bites began with the kind of moments that don’t make it into recipes:
+              someone brushing butter between delicate sheets, someone else crushing pistachios by hand,
+              and the whole kitchen smelling like warm syrup and toasted nuts.
+            </p>
+            <p style="margin-top:10px">
+              Our style is rooted in Palestinian and Jordanian traditions — crisp layers, a balanced sweetness,
+              and a pistachio-forward finish. We cut everything into bite-sized pieces so it’s easy to share,
+              easy to gift, and easy to fall in love with.
+            </p>
+            <div class="storyQuote">
+              “A box of baklawa is never just dessert — it’s a reason to sit down together.”
+            </div>
+          </div>
+
+          <div class="storyCard">
+            <h3>What you can expect</h3>
+            <p>
+              Every bite is designed to feel special: flaky, golden edges; a clean syrup finish that
+              doesn’t overpower; and a final pistachio sprinkle for that signature green.
+            </p>
+            <p style="margin-top:10px">
+              Whether it’s a thank-you, a celebration, or a simple craving, Baklawa Bites brings
+              a familiar comfort — with a modern presentation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="panel faq">
+          <h3 style="margin:0 0 8px">FAQ</h3>
+
+          <details>
+            <summary>How is shipping calculated?</summary>
+            <div class="answer">Shipping is a flat <strong>$4.99</strong> per order.</div>
+          </details>
+
+          <details>
+            <summary>How is tax calculated?</summary>
+            <div class="answer">
+              Tax is estimated at <strong>7.25%</strong>. If you need a different rate, update <code>TAX_RATE</code> in the page script.
+            </div>
+          </details>
+
+          <details>
+            <summary>Allergens?</summary>
+            <div class="answer">Contains wheat/gluten and nuts. May contain dairy depending on the recipe.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        © <span id="year"></span> Baklawa Bites • Palestinian–Jordanian style • Crafted for sharing
+      </div>
+    </footer>
+  </main>
+
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+  <aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Shopping cart">
+    <div class="drawerHeader">
+      <h3>Your Cart</h3>
+      <button class="iconBtn" id="closeCart" type="button" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="drawerBody">
+      <div id="cartItems"></div>
+
+      <div class="totals" aria-label="Order totals">
+        <div class="line"><span>Subtotal</span><span id="subtotal">$0.00</span></div>
+        <div class="line"><span>Shipping</span><span id="shipping">$0.00</span></div>
+        <div class="line"><span>Estimated tax (7.25%)</span><span id="tax">$0.00</span></div>
+        <div class="line grand"><span>Total</span><span id="grand">$0.00</span></div>
+      </div>
+    </div>
+
+    <div class="checkout">
+      <h4>Checkout</h4>
+      <form class="form" id="checkoutForm">
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input id="fullName" name="fullName" autocomplete="name" placeholder="Your name" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" autocomplete="email" placeholder="you@email.com" required />
+        </div>
+
+        <div class="field">
+          <label for="delivery">Delivery method</label>
+          <select id="delivery" name="delivery">
+            <option>Pickup</option>
+            <option>Local delivery</option>
+            <option>Ship</option>
+          </select>
+        </div>
+
+        <button class="placeOrder" id="placeOrder" type="submit">Place order</button>
+        <div class="note">You’ll receive an order confirmation email with next steps.</div>
+      </form>
+    </div>
+  </aside>
+
+  <script>
+    // ====== Storefront cart (client-side) ======
+    const TAX_RATE = 0.0725;
+    const SHIPPING_FLAT = 4.99;
+
+    const PRODUCTS = [
+      { id: "bb12", name: "Baklawa Bites — 12 Pack", price: 13.99, image: "assets/img/bites_tray.png", note: "Sampler Box" },
+      { id: "bb24", name: "Baklawa Bites — 24 Pack", price: 24.99, image: "assets/img/pan_diamonds.png", note: "Share Box" },
+      { id: "bb48", name: "Baklawa Bites — 48 Pack", price: 44.99, image: "assets/img/closeup_grid.png", note: "Party / Gifting Box" }
+    ];
+
+    const $ = (sel) => document.querySelector(sel);
+    const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+    const CART_KEY = "baklawa_bites_cart_v3";
+
+    function money(n){ return n.toLocaleString(undefined, { style: "currency", currency: "USD" }); }
+
+    function loadCart(){
+      try{
+        const raw = localStorage.getItem(CART_KEY);
+        if(!raw) return {};
+        const obj = JSON.parse(raw);
+        return obj && typeof obj === "object" ? obj : {};
+      }catch{
+        return {};
+      }
+    }
+    function saveCart(cart){ localStorage.setItem(CART_KEY, JSON.stringify(cart)); }
+
+    let cart = loadCart(); // { [id]: qty }
+
+    function cartCount(){ return Object.values(cart).reduce((a,b)=>a+b,0); }
+
+    function cartSubtotal(){
+      let subtotal = 0;
+      for(const [id, qty] of Object.entries(cart)){
+        const p = PRODUCTS.find(x => x.id === id);
+        if(p) subtotal += p.price * qty;
+      }
+      return subtotal;
+    }
+
+    function shippingFor(subtotal){ return subtotal > 0 ? SHIPPING_FLAT : 0; }
+
+    function taxFor(subtotal, shipping){
+      // Estimate tax on subtotal + shipping. Adjust if your tax rules differ.
+      const taxable = subtotal + shipping;
+      return taxable * TAX_RATE;
+    }
+
+    function renderBadge(){ $("#cartCount").textContent = String(cartCount()); }
+
+    function openCart(){
+      document.body.classList.add("cartOpen");
+      $("#cartDrawer").setAttribute("aria-hidden","false");
+    }
+    function closeCart(){
+      document.body.classList.remove("cartOpen");
+      $("#cartDrawer").setAttribute("aria-hidden","true");
+    }
+
+    function setQty(id, qty){
+      const q = Math.max(0, Math.floor(qty || 0));
+      if(q === 0) delete cart[id];
+      else cart[id] = q;
+      saveCart(cart);
+      renderAll();
+    }
+    function addToCart(id, qty=1){
+      const current = cart[id] || 0;
+      setQty(id, current + qty);
+      openCart();
+    }
+
+    function renderCartItems(){
+      const wrap = $("#cartItems");
+      wrap.innerHTML = "";
+      const entries = Object.entries(cart);
+
+      if(entries.length === 0){
+        wrap.innerHTML = `
+          <div class="panel" style="box-shadow:none;background:rgba(255,255,255,.55)">
+            <h3 style="margin:0 0 6px">Your cart is empty</h3>
+            <p style="margin:0">Add a package to get started.</p>
+          </div>`;
+        return;
+      }
+
+      for(const [id, qty] of entries){
+        const p = PRODUCTS.find(x => x.id === id);
+        if(!p) continue;
+
+        const item = document.createElement("div");
+        item.className = "cartItem";
+        item.innerHTML = `
+          <img src="${p.image}" alt="${p.name}">
+          <div>
+            <h4>${p.name}</h4>
+            <div class="meta">${p.note} • ${money(p.price)} each</div>
+          </div>
+          <div class="cartControls">
+            <div class="row">
+              <button type="button" aria-label="Decrease quantity">−</button>
+              <div style="min-width:24px;text-align:center;font-weight:750">${qty}</div>
+              <button type="button" aria-label="Increase quantity">+</button>
+            </div>
+            <div class="meta">${money(p.price * qty)}</div>
+            <button type="button" class="remove">Remove</button>
+          </div>
+        `;
+
+        const minusBtn = item.querySelector('button[aria-label="Decrease quantity"]');
+        const plusBtn = item.querySelector('button[aria-label="Increase quantity"]');
+        const removeBtn = item.querySelector(".remove");
+
+        minusBtn.addEventListener("click", () => setQty(id, qty - 1));
+        plusBtn.addEventListener("click", () => setQty(id, qty + 1));
+        removeBtn.addEventListener("click", () => setQty(id, 0));
+
+        wrap.appendChild(item);
+      }
+    }
+
+    function renderTotals(){
+      const subtotal = cartSubtotal();
+      const ship = shippingFor(subtotal);
+      const tax = taxFor(subtotal, ship);
+      const grand = subtotal + ship + tax;
+
+      $("#subtotal").textContent = money(subtotal);
+      $("#shipping").textContent = ship === 0 ? "$0.00" : money(ship);
+      $("#tax").textContent = money(tax);
+      $("#grand").textContent = money(grand);
+
+      $("#placeOrder").disabled = cartCount() === 0;
+      $("#placeOrder").style.opacity = $("#placeOrder").disabled ? ".6" : "1";
+      $("#placeOrder").style.cursor = $("#placeOrder").disabled ? "not-allowed" : "pointer";
+    }
+
+    function renderProductQty(){
+      $$(".qty").forEach(qtyWrap => {
+        const id = qtyWrap.getAttribute("data-id");
+        const span = qtyWrap.querySelector("span");
+        span.textContent = String(cart[id] || 0);
+      });
+    }
+
+    function renderAll(){
+      renderBadge();
+      renderCartItems();
+      renderTotals();
+      renderProductQty();
+    }
+
+    // Product controls
+    $$("[data-add]").forEach(btn => btn.addEventListener("click", () => addToCart(btn.getAttribute("data-add"), 1)));
+    $$(".qty").forEach(wrap => {
+      const id = wrap.getAttribute("data-id");
+      const [minus, plus] = wrap.querySelectorAll("button");
+      minus.addEventListener("click", () => setQty(id, (cart[id]||0) - 1));
+      plus.addEventListener("click", () => setQty(id, (cart[id]||0) + 1));
+    });
+
+    // Cart drawer
+    $("#openCart").addEventListener("click", openCart);
+    $("#closeCart").addEventListener("click", closeCart);
+    $("#backdrop").addEventListener("click", closeCart);
+
+    document.addEventListener("keydown", (e) => { if(e.key === "Escape") closeCart(); });
+
+    // Checkout: clears cart and shows confirmation
+    $("#checkoutForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      if(cartCount() === 0) return;
+
+      const name = ($("#fullName").value || "").trim() || "friend";
+      const total = $("#grand").textContent;
+
+      cart = {};
+      saveCart(cart);
+      renderAll();
+
+      $("#cartItems").innerHTML = `
+        <div class="panel" style="background:rgba(255,255,255,.78)">
+          <h3 style="margin:0 0 6px">Order received ✅</h3>
+          <p style="margin:0 0 10px">Thanks, <strong>${escapeHtml(name)}</strong>! We’ve received your order request.</p>
+          <p style="margin:0;color:rgba(31,31,31,.78)">Estimated total: <strong>${total}</strong></p>
+          <p style="margin:10px 0 0;color:rgba(31,31,31,.72);font-size:13px;line-height:1.5">
+            You’ll receive an email confirmation with next steps.
+          </p>
+        </div>
+      `;
+      $("#checkoutForm").reset();
+    });
+
+    function escapeHtml(str){
+      return str.replace(/[&<>"']/g, (m) => ({
+        "&":"&amp;",
+        "<":"&lt;",
+        ">":"&gt;",
+        """:"&quot;",
+        "'":"&#039;"
+      }[m]));
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    renderAll();
+  </script>
+</body>
+</html>
